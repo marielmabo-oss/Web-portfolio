@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity3</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            background-color: burlywood;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .profile {
+            background-color: pink;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 300px;
+        }
+        .profile img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .profile h1 {
+            font-size: 20px;
+            margin: 0;
+        }
+        .profile p {
+            font-size: 12px;
+        }
+        #btn-aboutme {
+            background-color: chocolate;
+            color: wheat;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 15px;
+            cursor: pointer;
+            border-radius: 8px;
+            font-size: 15px;
+        }
+        #btn-aboutme:hover {
+            background-color: coral;
+        }
+        .hide {
+            display: none;
+        }
+        #info {
+            margin-top: 15px;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile">
+        <img src="mabo.jpeg" alt="Photos">
+        <h1>MARIEL D. MABO</h1>
+        <p>I am a Full Stack SA KAGWAPA </p>
+        <button id="btn-aboutme">ABOUT ME</button>
+        <div id="info" class="hide">
+            <p>I am a self made programmer, My passion runs through my blood.</p>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const btnAboutme = document.getElementById('btn-aboutme');
+            const divAboutme = document.getElementById('info');
+
+            btnAboutme.addEventListener('click', function() {
+                if (divAboutme.classList.contains('hide')) {
+                    divAboutme.classList.remove('hide');
+                    btnAboutme.textContent = "SHOW LESS";
+                } else {
+                    divAboutme.classList.add('hide');
+                    btnAboutme.textContent = "ABOUT ME";
+                }
+            });
+        });
+    </script>
+</body>
+</html>

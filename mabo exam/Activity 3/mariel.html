@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hover Card - Mariel cutie</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+  
+  body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  text-align: center;
+  background: pink;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  width: 220px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.card p {
+  margin-top: 12px;
+  color: #333;
+  font-size: 14px;
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.card:hover p {
+  opacity: 1;
+  max-height: 100px;
+}
+
+  
+  </style>
+</head>
+<body>  
+  <div class="card">
+    <img src="mabo.jpeg" alt="Mariel">
+    <p>MARIEL CUTIE</p>
+  </div>
+</body>
+</html>
